@@ -332,5 +332,6 @@
 "2026-11-27": {"answers":"cactus,cacti","prompt":"What am I?","q1":"I’m scary on the outside.","q2":"I might be juicy on the inside.","q3":"A certain dragon and a certain pear come from me.","q4":"Dragon fruit and prickly pear come from me.","q5":"I’m a spiny desert plant."},
 "2026-11-28": {"answers":"claustrophobia","prompt":"What am I?","q1":"A hug could give you me.","q2":"A cave could give you me.","q3":"A closet could give you me.","q4":"A crowded elevator could give you me.","q5":"A tight sealed space could give you me."},
 "2026-11-29": {"answers":"sunset","prompt":"What am I?","q1":"I might be beautiful.","q2":"I might be romantic.","q3":"I’m never east.","q4":"I’m the end of something.","q5":"I’m the end of a day."},
-"2026-11-30": {"answers":"shovel","prompt":"What am I?","q1":"I might be used when it snows.","q2":"I might be used in the garden.","q3":"I might be used to hide treasure.","q4":"I’m similar to a trowel or a spade.","q5":"I dig."}
+"2026-11-30": {"answers":"shovel","prompt":"What am I?","q1":"I might be used when it snows.","q2":"I might be used in the garden.","q3":"I might be used to hide treasure.","q4":"I’m similar to a trowel or a spade.","q5":"I dig."},
+"2026-12-01": {"answers":"take","prompt":"What am I?","q1":"Do a double me.","q2":"Me two is a second try.","q3":"Me out is a quick bite.","q4":"Winner me all.","q5":"I’m done to showers, planes, seats, walks, and pictures.","message":"Twosday"}
 }
