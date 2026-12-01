@@ -309,7 +309,7 @@
 "2026-11-04": {"answers":"hammer,hammers","prompt":"What am I?","q1":"Jack me.","q2":"I’m in ears and pianos.","q3":"Sledge me.","q4":"When all you have is me, everything looks like a nail.","q5":"I’m a swinging tool."},
 "2026-11-05": {"answers":"archaeologist,archaeologists,archeologist","prompt":"Who am I?","q1":"I’m a type of scientist.","q2":"I conduct surveys.","q3":"I’m a type of historian.","q4":"I conduct excavations.","q5":"I’m similar to a paleontologist, but I specifically study human culture and history."},
 "2026-11-06": {"answers":"lunch","prompt":"What am I?","q1":"Have my break.","q2":"Take my money to buy me.","q3":"Bring me in my box.","q4":"My meats go in sandwiches.","q5":"I’m between breakfast and dinner."},
-"2026-11-07": {"answers":"rap","prompt":"Where am I?","q1":"I get a bad me.","q2":"I flow.","q3":"I rhyme.","q4":"I’m part of hip-hop.","q5":"I’m rhythmic poetry over a beat."},
+"2026-11-07": {"answers":"rap","prompt":"What am I?","q1":"I get a bad me.","q2":"I flow.","q3":"I rhyme.","q4":"I’m part of hip-hop.","q5":"I’m rhythmic poetry over a beat."},
 "2026-11-08": {"answers":"broke","prompt":"What am I?","q1":"I’m poor.","q2":"I’m not functional.","q3":"Add an ‘R’ to my end and I’m in between a purchase.","q4":"If it ain’t me, don’t fix it.","q5":"I’m the past tense of “break”."},
 "2026-11-09": {"answers":"fang","prompt":"What am I?","q1":"Dragons have me.","q2":"Cats have me.","q3":"Snakes have me.","q4":"Spiders have me.","q5":"Vampires have me."},
 "2026-11-10": {"answers":"pot","prompt":"What am I?","q1":"I might hold smelly things.","q2":"I might hold soup.","q3":"I might make you high.","q4":"I might hold Rupees.","q5":"I might hold a plant.","message":"Twosday"},
@@ -333,5 +333,6 @@
 "2026-11-28": {"answers":"claustrophobia","prompt":"What am I?","q1":"A hug could give you me.","q2":"A cave could give you me.","q3":"A closet could give you me.","q4":"A crowded elevator could give you me.","q5":"A tight sealed space could give you me."},
 "2026-11-29": {"answers":"sunset","prompt":"What am I?","q1":"I might be beautiful.","q2":"I might be romantic.","q3":"I’m never east.","q4":"I’m the end of something.","q5":"I’m the end of a day."},
 "2026-11-30": {"answers":"shovel","prompt":"What am I?","q1":"I might be used when it snows.","q2":"I might be used in the garden.","q3":"I might be used to hide treasure.","q4":"I’m similar to a trowel or a spade.","q5":"I dig."},
-"2026-12-01": {"answers":"take","prompt":"What am I?","q1":"Do a double me.","q2":"Me two is a second try.","q3":"Me out is a quick bite.","q4":"Winner me all.","q5":"I’m done to showers, planes, seats, walks, and pictures.","message":"Twosday"}
+"2026-12-01": {"answers":"take","prompt":"What am I?","q1":"Do a double me.","q2":"Me two is a second try.","q3":"Me out is a quick bite.","q4":"Winner me all.","q5":"I’m done to showers, planes, seats, walks, and pictures.","message":"Twosday"},
+"2026-12-02": {"answers":"rink,ice rink,skating rink","prompt":"Where am I?","q1":"People shoot here.","q2":"It’s cold here.","q3":"People spin here.","q4":"It’s slippery here.","q5":"Curling and hockey are played here."}
 }
