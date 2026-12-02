@@ -334,5 +334,6 @@
 "2026-11-29": {"answers":"sunset","prompt":"What am I?","q1":"I might be beautiful.","q2":"I might be romantic.","q3":"I’m never east.","q4":"I’m the end of something.","q5":"I’m the end of a day."},
 "2026-11-30": {"answers":"shovel","prompt":"What am I?","q1":"I might be used when it snows.","q2":"I might be used in the garden.","q3":"I might be used to hide treasure.","q4":"I’m similar to a trowel or a spade.","q5":"I dig."},
 "2026-12-01": {"answers":"take","prompt":"What am I?","q1":"Do a double me.","q2":"Me two is a second try.","q3":"Me out is a quick bite.","q4":"Winner me all.","q5":"I’m done to showers, planes, seats, walks, and pictures.","message":"Twosday"},
-"2026-12-02": {"answers":"rink,ice rink,skating rink","prompt":"Where am I?","q1":"People shoot here.","q2":"It’s cold here.","q3":"People spin here.","q4":"It’s slippery here.","q5":"Curling and hockey are played here."}
+"2026-12-02": {"answers":"rink,ice rink,skating rink","prompt":"Where am I?","q1":"People shoot here.","q2":"It’s cold here.","q3":"People spin here.","q4":"It’s slippery here.","q5":"Curling and hockey are played here."},
+"2026-12-03": {"answers":"triple","prompt":"What am I?","q1":"Add a ‘T’ to the end and I might be a lot of work.","q2":"My jump is in the Olympics.","q3":"My crown is an accomplishment in many sports, including baseball and horse racing.","q4":"Hat tricks involve me.","q5":"I’m three times as much."}
 }
