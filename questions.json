@@ -335,5 +335,7 @@
 "2026-11-30": {"answers":"shovel","prompt":"What am I?","q1":"I might be used when it snows.","q2":"I might be used in the garden.","q3":"I might be used to hide treasure.","q4":"I’m similar to a trowel or a spade.","q5":"I dig."},
 "2026-12-01": {"answers":"take","prompt":"What am I?","q1":"Do a double me.","q2":"Me two is a second try.","q3":"Me out is a quick bite.","q4":"Winner me all.","q5":"I’m done to showers, planes, seats, walks, and pictures.","message":"Twosday"},
 "2026-12-02": {"answers":"rink,ice rink,skating rink","prompt":"Where am I?","q1":"People shoot here.","q2":"It’s cold here.","q3":"People spin here.","q4":"It’s slippery here.","q5":"Curling and hockey are played here."},
-"2026-12-03": {"answers":"triple","prompt":"What am I?","q1":"Add a ‘T’ to the end and I might be a lot of work.","q2":"My jump is in the Olympics.","q3":"My crown is an accomplishment in many sports, including baseball and horse racing.","q4":"Hat tricks involve me.","q5":"I’m three times as much."}
+"2026-12-03": {"answers":"triple","prompt":"What am I?","q1":"Add a ‘T’ to the end and I might be a lot of work.","q2":"My jump is in the Olympics.","q3":"My crown is an accomplishment in many sports, including baseball and horse racing.","q4":"Hat tricks involve me.","q5":"I’m three times as much."},
+"2026-12-04": {"answers":"spoon,spoons","prompt":"What am I?","q1":"Table me.","q2":"I might magically bend.","q3":"Tea me.","q4":"I’m essential for soup.","q5":"I’m combined with a fork to make a spork."},
+"2026-12-05": {"answers":"exit","prompt":"What am I?","q1":"I’m important in an emergency.","q2":"I’m cued on stage.","q3":"I might have alarms.","q4":"My signs are on highways and in buildings.","q5":"I’m a way out."}
 }
