@@ -345,5 +345,6 @@
 "2026-12-10": {"answers":"border,borders","prompt":"What am I?","q1":"I’m sometimes a river.","q2":"I’m sometimes a coast.","q3":"I’m sometimes a straight line.","q4":"My crossings often require identification.","q5":"I’m between countries."},
 "2026-12-11": {"answers":"ultra","prompt":"What am I?","q1":"I can be man.","q2":"I can be sound.","q3":"I can be marine.","q4":"I can be marathon.","q5":"I can be violet."},
 "2026-12-12": {"answers":"stair,stairs","prompt":"What am I?","q1":"I’m a step.","q2":"My steps make a flight.","q3":"My flights make a case.","q4":"My case might be in a well.","q5":"Take the elevator instead."},
-"2026-12-13": {"answers":"stare","prompt":"What am I?","q1":"Don’t do me...①","q2":"①...to others, it’s rude.","q3":"①...to the sun...②","q4":"②...or you’ll go blind.","q5":"I’m looking without blinking."}
+"2026-12-13": {"answers":"stare","prompt":"What am I?","q1":"Don’t do me...①","q2":"①...to others, it’s rude.","q3":"①...to the sun...②","q4":"②...or you’ll go blind.","q5":"I’m looking without blinking."},
+"2026-12-14": {"answers":"fog","prompt":"What am I?","q1":"I’m easy to see.","q2":"I’m dangerous for ships.","q3":"I might be a theatrical effect.","q4":"I’m hard to see through.","q5":"I’m condensed water droplets in the air."}
 }
