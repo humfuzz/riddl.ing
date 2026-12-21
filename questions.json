@@ -352,5 +352,6 @@
 "2026-12-17": {"answers":"millenium","prompt":"What am I?","q1":"I’m long.","q2":"There are two of me right now.","q3":"You won’t live to see the third me.","q4":"I’m not a million years.","q5":"I’m a thousand years."},
 "2026-12-18": {"answers":"diaper,nappy","prompt":"What am I?","q1":"You need me when you’re young.","q2":"You might need me when you’re old.","q3":"Astronauts and divers might need me.","q4":"Guards and drivers might need me...","q5":"...because there’s no time to use the toilet."},
 "2026-12-19": {"answers":"napkin","prompt":"What am I?","q1":"I’m folded.","q2":"I sound like a sleepy cousin.","q3":"I’m often white.","q4":"I wipe.","q5":"I’m paper or cloth found next to spoons."},
-"2026-12-20": {"answers":"flake","prompt":"What am I?","q1":"Don’t invite me.","q2":"Eat me for breakfast.","q3":"One of me is tiny, but many of me will change the landscape.","q4":"My winter symbol is white.","q5":"Here are three snow me: ❅❄❆"}
+"2026-12-20": {"answers":"flake","prompt":"What am I?","q1":"Don’t invite me.","q2":"Eat me for breakfast.","q3":"One of me is tiny, but many of me will change the landscape.","q4":"My winter symbol is white.","q5":"Here are three snow me: ❅❄❆"},
+"2026-12-21": {"answers":"sleigh","prompt":"What am I?","q1":"I might be made of wood.","q2":"I’m pulled.","q3":"I glide.","q4":"My bells ring.","q5":"I’m Santa’s vehicle of choice."}
 }
