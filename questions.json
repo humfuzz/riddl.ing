@@ -357,5 +357,6 @@
 "2026-12-22": {"answers":"log","prompt":"What am I?","q1":"I sleep very well.","q2":"I make numbers smaller.","q3":"I’m seen in cabins.","q4":"Online, I might be change, web, or chat.","q5":"I’m found in fireplaces.","message":"Twosday"},
 "2026-12-23": {"answers":"polar bear","prompt":"What am I?","q1":"I’m dangerous.","q2":"I love the cold.","q3":"I live in the north.","q4":"I eat seals.","q5":"I’m a white ice-loving land mammal."},
 "2026-12-24": {"answers":"eve","prompt":"What am I?","q1":"I might be first or second.","q2":"I’m within seven.","q3":"I’m before 01-01 or 11-01.","q4":"I’m famous for eating fruit.","q5":"I’m the night before a day."},
-"2026-12-25": {"answers":"workshop,santa's workshop","prompt":"Where am I?","q1":"I might be in Canada.","q2":"I might be in a garage.","q3":"I might be a practical class in university or in a conference.","q4":"Make things here.","q5":"There might be elves here."}
+"2026-12-25": {"answers":"workshop,santa's workshop","prompt":"Where am I?","q1":"I might be in Canada.","q2":"I might be in a garage.","q3":"I might be a practical class in university or in a conference.","q4":"Make things here.","q5":"There might be elves here."},
+"2026-12-26": {"answers":"scarf","prompt":"What am I?","q1":"I might be long.","q2":"I might be warm.","q3":"I wrap.","q4":"I might be knitted.","q5":"I’m worn around the neck and shoulders."}
 }
