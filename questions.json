@@ -355,5 +355,7 @@
 "2026-12-20": {"answers":"flake","prompt":"What am I?","q1":"Don’t invite me.","q2":"Eat me for breakfast.","q3":"One of me is tiny, but many of me will change the landscape.","q4":"My winter symbol is white.","q5":"Here are three snow me: ❅❄❆"},
 "2026-12-21": {"answers":"sleigh","prompt":"What am I?","q1":"I might be made of wood.","q2":"I’m pulled.","q3":"I glide.","q4":"My bells ring.","q5":"I’m Santa’s vehicle of choice."},
 "2026-12-22": {"answers":"log","prompt":"What am I?","q1":"I sleep very well.","q2":"I make numbers smaller.","q3":"I’m seen in cabins.","q4":"Online, I might be change, web, or chat.","q5":"I’m found in fireplaces.","message":"Twosday"},
-"2026-12-23": {"answers":"polar bear","prompt":"What am I?","q1":"I’m dangerous.","q2":"I love the cold.","q3":"I live in the north.","q4":"I eat seals.","q5":"I’m a white ice-loving land mammal."}
+"2026-12-23": {"answers":"polar bear","prompt":"What am I?","q1":"I’m dangerous.","q2":"I love the cold.","q3":"I live in the north.","q4":"I eat seals.","q5":"I’m a white ice-loving land mammal."},
+"2026-12-24": {"answers":"eve","prompt":"What am I?","q1":"I might be first or second.","q2":"I’m within seven.","q3":"I’m before 01-01 or 11-01.","q4":"I’m famous for eating fruit.","q5":"I’m the night before a day."},
+"2026-12-25": {"answers":"workshop,santa's workshop","prompt":"Where am I?","q1":"I might be in Canada.","q2":"I might be in a garage.","q3":"I might be a practical class in university or in a conference.","q4":"Make things here.","q5":"There might be elves here."}
 }
