@@ -363,5 +363,7 @@
 "2026-12-28": {"answers":"hibernation,hibernate","prompt":"What am I?","q1":"I’m slow.","q2":"Snails do me.","q3":"Bumblebees do me.","q4":"Bears do me.","q5":"I’m a deep winter sleep."},
 "2026-12-29": {"answers":"lift","prompt":"What am I?","q1":"Need a me?","q2":"Skaters do me.","q3":"I can make you look taller.","q4":"Skiers use me.","q5":"I’m a ride, a raise, a shoe insert, or an elevator.","message":"Twosday"},
 "2026-12-30": {"answers":"elsa,queen elsa of arendelle,the snow queen,elsa the snow queen","prompt":"Who am I?","q1":"I’m cold.","q2":"I’m magical.","q3":"I’m an older sibling.","q4":"I made a talking snowman.","q5":"The cold never bothered me anyway."},
-"2026-12-31": {"answers":"fishing,fish,fisher,fisherman","prompt":"What am I?","q1":"Ice me.","q2":"Fly me.","q3":"Sport me.","q4":"Spear me.","q5":"Deep sea me."}
+"2026-12-31": {"answers":"fishing,fish,fisher,fisherman","prompt":"What am I?","q1":"Ice me.","q2":"Fly me.","q3":"Sport me.","q4":"Spear me.","q5":"Deep sea me."},
+"2027-01-01": {"answers":"tape","prompt":"What am I?","q1":"I play.","q2":"I mask.","q3":"I stick.","q4":"I repair.","q5":"I measure."},
+"2027-01-02": {"answers":"chocolate,chocolates","prompt":"What am I?","q1":"I come in colours.","q2":"I come in balls.","q3":"I come in bars.","q4":"I come in coated nuts.","q5":"I come in candy wrappers."}
 }
